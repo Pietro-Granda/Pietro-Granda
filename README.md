@@ -1,24 +1,67 @@
-# 💫 About Me:
-# 👋 Ciao, sono Pietro<br><br>Sono uno **studente di Informatica** che ama programmare e capire come funzionano le cose “sotto il cofano”.  <br>Oggi lavoro soprattutto con **C, C++ e Java**, e uso questi linguaggi per creare piccoli progetti reali mentre continuo a studiare e migliorare.<br><br>---<br><br>## 👨‍💻 Cosa faccio<br><br>- Scrivo programmi in **C** usando `struct`, array, funzioni e file<br>- Sviluppo piccoli esercizi e progetti in **C++** per allenarmi con logica e sintassi<br>- Uso **Java** per imparare i concetti di programmazione a oggetti (classi, metodi, oggetti)<br>- Inizio a muovere i primi passi con **HTML e CSS** per creare interfacce semplici<br><br>Non sono ancora un programmatore esperto, ma:<br>- so scrivere codice che **compila, funziona e ha senso**,  <br>- cerco di migliorare la **chiarezza** del codice (nomi delle variabili, funzioni, commenti),  <br>- voglio capire non solo *cosa* funziona, ma anche *perché* funziona.<br><br>---<br><br>## 📚 Cosa sto studiando adesso<br><br>In questo periodo mi sto concentrando su:<br><br>- 🔹 **Puntatori e struct in C**  <br>- 🔹 **Array, cicli e gestione dell’input** in C e C++  <br>- 🔹 **Classi, attributi e metodi** in Java  <br>- 🔹 Basi di **HTML/CSS** per dare una faccia ai miei progetti<br><br>Il mio obiettivo è **imparare il più possibile**, un passo alla volta, costruendo progetti che mi aiutino a fissare meglio i concetti.<br><br>---<br><br>## 🧠 Progetti su cui ho lavorato<br><br>Alcuni esempi di progetti che ho fatto per esercitarmi:<br><br>- 🧾 **Anagrafe in C** – gestione di persone tramite struct e file di testo  <br>- 🎮 **Tris in C** – gioco del tris con matrice 3x3 e controllo delle combinazioni vincenti  <br>- 📚 **Media voti in C++** – calcolo della media di voti usando array e cicli  <br>- 👤 **Classe Persona in Java** – primi passi con oggetti, attributi e metodi  <br><br>Cerco di tenere i miei progetti su GitHub in modo che si possa vedere:<br>- come scrivo il codice oggi,<br>- come miglioro nel tempo.<br><br>---<br><br>## 🚀 Obiettivi<br><br>Nel prossimo periodo vorrei:<br><br>- Imparare le basi di **Python** e dei **database**<br>- Costruire un piccolo progetto **web full-stack**<br>- Approfondire **algoritmi e strutture dati**<br>- Continuare a migliorare il mio **portfolio** e l’organizzazione dei repository su GitHub<br><br>---<br><br>## 🛠️ Strumenti che uso<br><br>- **Editor:** VS Code  <br>- **Versionamento:** Git & GitHub  <br>- **Compilatori:** GCC / G++ / JDK  <br>- **Ambiente:** terminale + browser per testare piccole pagine web<br><br>---<br>Se vuoi darmi feedback sui miei progetti o suggerirmi cosa migliorare, sono sempre felice di imparare qualcosa di nuovo 🙂<br>
+# 👋 Ciao, sono Pietro
 
+Studente di Informatica appassionato di programmazione e di come funzionano i sistemi "sotto il cofano". Lavoro soprattutto con **C, C++ e Java** per creare piccoli progetti concreti mentre continuo a studiare e migliorare.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pietro_granda) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pie.granda) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:boscaratopietro@gmail.com) 
-
-# 💻 Tech Stack:
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pietro-Granda&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pietro-Granda&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pietro-Granda&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pietro-Granda&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Pietro-Granda&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pietro_granda)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pie.granda)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:boscaratopietro@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Pietro-Granda&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 Cosa faccio e su cosa mi sto concentrando
+
+Non punto a fare tutto subito: preferisco scrivere codice che **compila, funziona ed è leggibile**, curando nomi di variabili e funzioni e capendo *perché* una soluzione funziona.
+
+* **C & C++:** gestione di `struct`, puntatori, array, cicli, file di testo e input/output.
+* **Java:** primi passi con la programmazione a oggetti (`classi`, attributi, metodi e oggetti).
+* **Web di base:** prime pagine in **HTML5** e **CSS3** per affiancare un'interfaccia semplice agli esercizi.
+
+---
+
+## 🧠 Progetti di esercizio
+
+Alcuni progetti con cui sto allenando logica, strutture dati e organizzazione del codice:
+
+* **Anagrafe in C** — Gestione di record tramite `struct` e salvataggio su file di testo.
+* **Tris in C** — Gioco su matrice 3x3 con controllo delle condizioni di vittoria e pareggio.
+* **Media voti in C++** — Calcolo e analisi di voti tramite array e cicli.
+* **Classe Persona in Java** — Esercizio introduttivo su attributi, metodi e logica OOP.
+
+---
+
+## 🛠️ Strumenti e Stack Attuale
+
+**Linguaggi**
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+**Editor, versione e ambienti**
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
+
+---
+
+## 🚀 Prossimi obiettivi
+
+* Imparare le basi di **Python** e dei **database**.
+* Realizzare un piccolo progetto **web** completo.
+* Approfondire **algoritmi e strutture dati**.
+* Continuare a migliorare **portfolio** e organizzazione dei repository su GitHub.
+
+---
+
+## 📊 Statistiche GitHub
+
+> Se qualche badge o grafico qui sotto non carica all'istante, è per i limiti temporanei dei servizi gratuiti esterni.
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pietro-Granda&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Pietro-Granda&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+
+---
+Se vuoi darmi feedback sui miei progetti o suggerirmi cosa migliorare, scrivimi pure 🙂
